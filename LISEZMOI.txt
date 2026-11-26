@@ -1,0 +1,1 @@
+Dépose ici gauche.png et droite.png (PNG, fond blanc ou transparent) exportés de Canva : ils s'affichent dans les coins du site.
